@@ -61,8 +61,8 @@ test('the pressure a wanted humidity needs, and the round trip', () => {
 });
 
 test('the refusals carry their Arabic messages', () => {
-  assert.throws(() => H.saturationPressure(100), /بين -40 و 60/);
-  assert.throws(() => H.saturationPressure(-60), /بين -40 و 60/);
+  assert.throws(() => H.saturationPressure(100), /بين سالب 40 و 60 درجة مئوية/);
+  assert.throws(() => H.saturationPressure(-60), /بين سالب 40 و 60 درجة مئوية/);
   assert.throws(() => H.relativeHumidity(20, -1), /موجب أو صفر/);
   assert.throws(() => H.absoluteHumidity(20, 120), /بين صفر و 100/);
   assert.throws(() => H.dewPoint(20, 0), /أكبر من صفر وحتى 100/);
