@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-relative-humidity-and-dew-point",
+  "version": "1.0.0",
+  "description": "Relative humidity in Arabic: the saturation vapour pressure at a temperature, the relative and absolute humidity, the dew point, and the vapour pressure a wanted humidity needs",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["physics", "humidity", "dew point", "vapour pressure", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
